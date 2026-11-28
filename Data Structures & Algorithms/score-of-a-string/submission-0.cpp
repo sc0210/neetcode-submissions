@@ -1,0 +1,11 @@
+class Solution {
+public:
+    int scoreOfString(string s) {
+        int sum;
+        for(int i=0; i <s.length()-1; i++){
+            sum += abs(s[i+1]-s[i]);
+        }
+        
+        return sum;
+    }
+};
